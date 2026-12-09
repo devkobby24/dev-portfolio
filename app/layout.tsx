@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/app/theme-provider";
-import { Analytics } from "@vercel/analytics/react";
 import { profile } from "@/data";
 import SiteStarProvider from "@/components/SiteStarProvider";
 import Chat from "@/components/Chat";
@@ -47,7 +46,6 @@ export default function RootLayout({
             {children}
             <Chat />
           </SiteStarProvider>
-          <Analytics />
         </ThemeProvider>
       </body>
     </html>
